@@ -1,0 +1,19 @@
+streamlit>=1.30.0
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+requests>=2.31.0
+gridstatus>=0.28.0
+# Price forecasting (ARIMA)
+statsforecast>=1.6.0
+plotly>=5.18.0
+# Training (FluidStack local workload)
+torch>=2.0.0
+transformers>=4.36.0
+peft>=0.7.0
+datasets>=2.16.0
+accelerate>=0.25.0
+# LLM chatbot (optional)
+openai>=1.0.0
+# Tinker distributed training (optional - install if using Tinker backend)
+# pip install tinker

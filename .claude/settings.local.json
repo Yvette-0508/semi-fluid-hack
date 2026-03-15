@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:opensource.gridstatus.io)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:docs.fluidstack.io)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:docs.atlas.fluidstack.io)",
+      "WebSearch"
+    ]
+  }
+}
